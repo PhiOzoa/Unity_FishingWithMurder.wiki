@@ -8,9 +8,9 @@ Fishing With Murder is a life sim focused on fishing. You control a character th
 * Go fishing
 
 
-## Overworld ##
+# Overworld #
 
-### **Walk around the environment** ###
+## **Walk around the environment** ##
 This control is purely to get around, accelerating and decelerating will be near instant.
 
 WASD or left gamepad joystick to move omnidirectionally.
@@ -24,12 +24,12 @@ Space or down face-button to interact.
 
 Space or down face-button to advance dialogue.
 
-### Examine objects in the world ###
+## Examine objects in the world ##
 Upon walking up to objects that can be interacted with a UI element will show above the object. Interacting with the object pauses gameplay, brings up a text box to describe what is observed. Interacting with an object may add an object to your inventory or add information to your journal.
 
 Space or down face-button to interact.
 
-### Access and manipulate menus ###
+## Access and manipulate menus ##
 At any time when not interacting in the overworld the player can open their menus.
 
 These include:
@@ -46,7 +46,7 @@ WASD, left gamepad joystick, or gamepad directional buttons to navigate menus.
 
 Space or down face-button to select menu items.
 
-### Go fishing ###
+## Go fishing ##
 At any time when not interacting in the overworld you can begin to cast your fishing line. This will stop your character from moving, instead you move a reticle on the horizontal plane within a radius of your character that denotes where you are going to cast your line. The reticle will be green when it is over a valid casting spot (ie. a body of water). When it is over an invalid casting spot it will be red, and you will be unable to cast. If you wish to cancel your cast you may move the reticle onto your character and press the cast button, or press the cancel button. If you cast in a valid casting spot your character will cast their hook into the water and the game will shift to the fishing gameplay scene.
 
 
@@ -58,6 +58,6 @@ Esc or right face-button to cancel casting mode.
 
 WASD or left gamepad joystick to move casting reticle.
 
-## Fishing ##
+# Fishing #
 
 In the fishing gameplay mode you control your character's fish hook as it 
