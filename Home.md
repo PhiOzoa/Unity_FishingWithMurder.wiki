@@ -6,4 +6,4 @@
 ## [[Story|Story]] ##
 
 
-## [[World|World]] ##
+## [[World Design|World]] ##
