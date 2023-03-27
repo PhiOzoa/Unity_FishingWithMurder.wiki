@@ -63,5 +63,4 @@ Esc or right face-button to cancel casting mode.
 WASD or left gamepad joystick to move casting reticle.
 
 # Fishing #
-
-In the fishing gameplay mode you control your character's fish hook as it 
+To be filled out.
