@@ -11,7 +11,9 @@ Fishing With Murder is a life sim focused on fishing. You control a character th
 
 ### Walk around the environment ###
 This control is purely to get around, accelerating and decelerating will be near instant.
+
 WASD or left gamepad joystick to move omnidirectionally.
+
 Hold shift or bottom face-button to run.
 
 ### Interact with NPCs
