@@ -16,4 +16,4 @@ So, the town of jarrah key has been decided to be loosely based off the small fi
 The initial idea we had was an area, geologically speaking, that would make sense to have plenty of different types of fishing locations including beach, lake, and river biomes to name a few. Establishing a particular location to work into the story was a task our team settled early on in development as it felt quite integral to the mystery thriller elements of the story...
 And with this I must conclude; for if I were to say much more, I fear it’d ruin the story.
 
-- written by Jasmine
+^ written by Jasmine
