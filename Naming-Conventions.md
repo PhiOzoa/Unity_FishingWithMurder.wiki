@@ -1,5 +1,5 @@
 # File Naming conventions for 2d and 3d assets  
-[Area] {category} - "item name"  
+[Area] {category} - "item name"  .png/.jpeg/.fbx/.obj
   
 **Area:**    
 - Overworld   
