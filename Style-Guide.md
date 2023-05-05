@@ -14,7 +14,7 @@ Moodboard:
 ![character moodboard](https://imgur.com/HPYemOg)
 
 Character concept art:  
-![character concepts 1](https://imgur.com/MjtifEu)  
+![character concepts 1](https://i.imgur.com/MjtifEu.jpeg)  
 ![character concepts 2](https://imgur.com/AleAlro)  
 ![character concepts 3](https://imgur.com/J4IECMT)  
 ^ Susan's art and moodboard
