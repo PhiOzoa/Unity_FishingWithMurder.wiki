@@ -6,7 +6,7 @@ Overall the style for Fishing with Murder is "cutesy" and chibi-like. Simple sha
 # Fishing Scenes style - 
 Each of the 3 areas - Lake, River and Beach - Have their own shape language and colour palette to help them stand out and easily let players know where they are fishing. 
 ![Fishing scene asset concepts - shapes](https://imgur.com/1SPPHuf)
-![Fishing scene asset concepts - colour ](https://imgur.com/a/3pwIzD2)
+![Fishing scene asset concepts - colour](https://imgur.com/3k4Tcue)
 
 
 # 3D assets -
