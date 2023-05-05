@@ -43,13 +43,13 @@
 
 # 2D assets
 ## UI
-Inventory tacklebox 
-depth meter + marker
-Alert icon 
-Bite icon 
-Interest meter
-Dialogue box
-Shop layout  
-fish species book  
-time of day icons    
+Inventory tacklebox   
+depth meter + marker  
+Alert icon   
+Bite icon     
+Interest meter  
+Dialogue box  
+Shop layout    
+fish species book    
+time of day icons      
 
