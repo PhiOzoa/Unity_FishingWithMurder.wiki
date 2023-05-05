@@ -4,8 +4,9 @@ Overall the style for Fishing with Murder is "cutesy" and chibi-like. Simple sha
 # Overworld style - 
 
 # Fishing Scenes style - 
-
-![](https://cdn.discordapp.com/attachments/1088690158167146567/1097393684577792110/IMG_1995.png)
+Each of the 3 areas - Lake, River and Beach - Have their own shape language and colour palette to help them stand out and easily let players know where they are fishing. 
+![Fishing scene asset concepts - shapes](https://imgur.com/1SPPHuf)
+![Fishing scene asset concepts - colour ](https://imgur.com/a/3pwIzD2)
 
 
 # 3D assets -
