@@ -1,7 +1,7 @@
 ## File Naming conventions for 2d and 3d assets  
 [Area] {category} - "item name"  .png/.jpeg/.fbx/.obj  
 
-**Example:** "Ocean plant - seaweed.png"
+**Example:** "Ocean plant - seaweed.fbx"
   
 **Area:**    
 - Overworld   
