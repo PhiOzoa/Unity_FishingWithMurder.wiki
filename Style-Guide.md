@@ -1,10 +1,10 @@
-# Overview - 
+# Overview
 Overall the style for Fishing with Murder is "cutesy" and chibi-like. Simple shapes and saturated colours. The whole vibe should be a happy on which juxtaposes the darker aspects of the game. Similar vibe and look to Animal Crossing: New Horizons and A Short Hike. 
 
-# Overworld style - 
+# Overworld style
 Tilted top-down POV. Toy-like scale. Bright, happy, similar to Animal Crossing: New Horizons and A Short Hike in POV style and colours. Simple houses, trees and bushes. Distinct areas/peers to go between to fish.
 
-# Character style - 
+# Character style
 Chibi cute simple.  
 Big head in proportion to body.  
 Base turnaround:  
@@ -19,12 +19,12 @@ Character concept art:
 ![character concepts 3](https://imgur.com/J4IECMT)  
 ^ Susan's art and moodboard
 
-# Fishing Scenes style - 
+# Fishing Scenes style
 Each of the 3 areas - Lake, River and Beach - Have their own shape language and colour palette to help them stand out and easily let players know where they are fishing.   
 ![Fishing scene asset concepts - shapes](https://imgur.com/1SPPHuf)  
 ![Fishing scene asset concepts - colour](https://imgur.com/3k4Tcue)
 
-# 3D assets -
+# 3D assets
 
 Simple Low-poly stylised.  
 Max 2500 polys  
@@ -41,5 +41,5 @@ Examples:
 ![3D texture examples ](https://imgur.com/X3zVyzy)
 
 
-# UI - 
+# UI Design
 Simple and fishing themed. Inventory is styled to be a tacklebox. Species book is filled with 2D drawings of the fish with a description and info underneath. Pop up's (dialogue or prompts) in simple rounded edged boxes either bottom of screen for dialogue or middle of screen for "you caught _____ fish" prompts. Time of day, what day and other info displayed in corner of screen with 2D icons. 
