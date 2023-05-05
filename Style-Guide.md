@@ -42,4 +42,4 @@ Examples:
 
 
 # UI - 
-
+Simple and fishing themed. Inventory is styled to be a tacklebox. Species book is filled with 2D drawings of the fish with a description and info underneath. Pop up's (dialogue or prompts) in simple rounded edged boxes either bottom of screen for dialogue or middle of screen for "you caught _____ fish" prompts. Time of day, what day and other info displayed in corner of screen with 2D icons. 
