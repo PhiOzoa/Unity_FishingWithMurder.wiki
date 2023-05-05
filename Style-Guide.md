@@ -27,7 +27,7 @@ Each of the 3 areas - Lake, River and Beach - Have their own shape language and 
 # 3D assets -
 
 Simple Low-poly stylised.  
-Max 1500 polys  
+Max 2500 polys  
 Exported as .fbx or .obj  
 
 Simple soft and stylised textures.
