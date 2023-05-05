@@ -8,21 +8,21 @@ Tilted top-down POV. Toy-like scale. Bright, happy, similar to Animal Crossing: 
 Chibi cute simple.  
 Big head in proportion to body.  
 Base turnaround:  
-![base character turnaround ](https://i.imgur.com/KM67G0k)
+![base character turnaround ](https://i.imgur.com/KM67G0k.jpeg)
 
 Moodboard:   
-![character moodboard](https://i.imgur.com/HPYemOg)
+![character moodboard](https://i.imgur.com/HPYemOg.jpeg)
 
 Character concept art:  
 ![character concepts 1](https://i.imgur.com/MjtifEu.jpeg)  
-![character concepts 2](https://1.imgur.com/AleAlro)  
-![character concepts 3](https://1.imgur.com/J4IECMT)  
+![character concepts 2](https://1.imgur.com/AleAlro.jpeg)  
+![character concepts 3](https://1.imgur.com/J4IECMT.jpeg)  
 ^ Susan's art and moodboard
 
 # Fishing Scenes
 Each of the 3 areas - Lake, River and Beach - Have their own shape language and colour palette to help them stand out and easily let players know where they are fishing.   
-![Fishing scene asset concepts - shapes](https://i.imgur.com/1SPPHuf)  
-![Fishing scene asset concepts - colour](https://i.imgur.com/3k4Tcue)  
+![Fishing scene asset concepts - shapes](https://i.imgur.com/1SPPHuf.jpeg)  
+![Fishing scene asset concepts - colour](https://i.imgur.com/3k4Tcue.jpeg)  
 
 ### Lake:  
 **Shape Language:** Geometric and angled.   
@@ -47,10 +47,10 @@ Texturing done in greyscale - colour to be added in Unity.
 Greys kept between 25% - 75% brightness/darkness (no 100% black or white to allow for in engine lighting)
 
 Moodboard for guidance on texturing:  
-![3D asset moodboard](https://i.imgur.com/0B8jgKL)
+![3D asset moodboard](https://i.imgur.com/0B8jgKL.jpeg)
 
 Examples:  
-![3D texture examples ](https://i.imgur.com/X3zVyzy)
+![3D texture examples ](https://i.imgur.com/X3zVyzy.jpeg)
 
 
 # UI 
