@@ -8,6 +8,7 @@
 - Lake  
 - River  
 - Beach  
+- UI
 - Other  
 
 **Category:**
@@ -16,6 +17,7 @@
 - Plant
 - Rock
 - Misc
+- Icon
 
 
 
