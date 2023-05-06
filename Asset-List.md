@@ -46,8 +46,10 @@
 Inventory tacklebox   
 depth meter + marker  
 Alert icon   
+Lost interest icon   
+Sparkles  
 Bite icon     
-Interest meter  
+Interest icon 
 Dialogue box  
 Shop layout    
 fish species book    
