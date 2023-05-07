@@ -25,9 +25,9 @@ Variables that are a unique instantiated instance of a class, enumerator, list, 
 All operations other than the not "!" before a bool will be written with spaces on either side.
 
 **Eg**
-* c = a + b
-* if(!on && (switchPower >= blowOutCapacity) )
-* if(dog.colour == "Brown")
+* ```c = a + b```
+* ```if(!on && (switchPower >= blowOutCapacity) )```
+* ```if(dog.colour == "Brown")```
 
 ***
 
