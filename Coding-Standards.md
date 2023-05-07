@@ -31,6 +31,13 @@ All operations other than the not "!" before a bool will be written with spaces 
 
 ***
 
+All neighbouring braces will have a space between.
+
+**Eg**
+* ```if( (WithinRange(position1, position2) ) && (AtSpeed(curSpeed) ) && (!scared) )```
+
+***
+
 Any statements that can be written as either a single line without curly braces or any number of lines with curly braces will be written with curly braces.
 
 Curly braces will always be on a separate line to their relevant statement.
