@@ -26,6 +26,7 @@ Each fishing spot has a different environment, and a new and interesting set of 
 
 The story, the aesthetic and the fishing are the most central features of the game and we worked hard to make something that meshed the exact idea we had all formulated. The idea that the player can watch a game but not have it feel like a cutscene was a core concept we experimented with in the early stages too. Like, the player will solve the mysteries, but they won’t solve them. For instance, the player might find a bracelet in the lake and then because they don’t know who it is, they’ll hand it into the town hall or police station and then the police could arrest the players neighbour for murder, and it’ll be revealed that the bracelet was the evidence required to make the arrest.
 
+-edited by Jasmine
 
 ## Interact with standard NPCs ##
 Upon walking up to NPCs with something to say, they will stop what they are doing and face the player character, a UI element will show above the NPC's head to indicate they can be interacted with. Interacting with NPCs pauses gameplay, brings up dialogue UI with character portraits and a text box. Dialogue is straightforward and returns to normal gameplay when exhausted. Interacting with an NPC may add an object to your inventory or add information to your journal.
