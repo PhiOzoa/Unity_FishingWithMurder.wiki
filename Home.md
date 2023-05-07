@@ -14,6 +14,6 @@ Fishing With Murder is a humble life sim in a shady arboreal village where you s
 
 ## [[Coding Standards|Coding Standards]] ##
 
-## [[Coding Standards|Coding Standards]] ##
+## [[Issue Tracker Base|Issue Tracker Base]] ##
 
 ## [[World|World]] ##
