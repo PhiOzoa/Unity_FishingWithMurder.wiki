@@ -22,19 +22,19 @@ Character concept art:
 
 Main character final design includes plaid shirt, rubber boots, fishing vest loaded with pockets and a bucket hat decorated with fishing lures. These elements are what you would find in a typical fishing outfit. Long hair covering eyes to make the character seem more mysterious and unkept facial hair to reflect his backstory.
 
-Mayor
+Mayor:
 Mayor is an elderly man with a round figure, wearing a little top hat and flowing cape. The hat and cape also represents his authority. His design is meant to portray a jolly appearance with a warm welcoming personality. 
 
-Doctor
+Doctor:
 The Doctor given obvious elements such as white coat and stethoscope clearly portray his profession. The eye patch may seem like a unsettling feature especially in the context of this game but it allows the player to theorise how he lost his eye. However patients must feel comfortable with their doctor and by adding a heart to the patch to make him seem more welcoming. Additionally he has a bowl hair cut which is not typically an aesthetic choice but this is to show that he cares more about his patients than his appearance.
 
-The kid 
+The kid:
 His facial expression portrays a mischievous and rebellious personality. Simplicity is associated with children and so he wears a simple stripe and a cap worn backwards shows his carefree nature. Additionally, the pointy tooth adds to his playful appearance and gives a bit of edge.
 
-Police man
+Police man:
 The police man is given a muscular build to show power and authority. The police cap shows that he is proud to work in the police force. He also wears  thick sunglasses and a serious facial expression to emphasise his intimidating presence.
 
-Old lady
+Old lady:
 She wears a dress with a frilly collar and a Victorian nightcap with flowers, this adds femininity to the character and emphasise her age. She shows a soft tired facial expression and wears small reading glasses. All these elements are used to a sweet and cozy appearance 
 
 # Fishing Scenes
