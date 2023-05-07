@@ -22,6 +22,15 @@ Variables that are a unique instantiated instance of a class, enumerator, list, 
 
 ***
 
+All operations other than the not "!" before a bool will be written with spaces on either side.
+
+**Eg**
+* c = a + b
+* if(!on && (switchPower >= blowOutCapacity) )
+* if(dog.colour == "Brown")
+
+***
+
 Any statements that can be written as either a single line without curly braces or any number of lines with curly braces will be written with curly braces.
 
 Curly braces will always be on a separate line to their relevant statement.
