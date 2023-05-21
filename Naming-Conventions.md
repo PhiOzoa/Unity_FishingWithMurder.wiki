@@ -8,8 +8,9 @@
 - Lake  
 - River  
 - Beach  
-- UI
-- Other  
+- UI  
+- Fish  
+- Character   
 
 **Category:**
 - Prop
