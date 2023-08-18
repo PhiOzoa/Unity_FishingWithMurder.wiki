@@ -1,77 +1,111 @@
-Fishing With Murder is a life sim focused on fishing. You control a character that walks around an overworld, where they can:
+# Gameplay Overview
 
-* Walk around the environment
-* Interact with standard NPCs
-* Interact with merchant NPC
-* Examine objects in the world 
-* Access and manipulate menus
-* Go fishing
+## Overworld
 
+### Overview
 
-# Overworld #
+During overworld mode of gameplay, the player can:
+    • Explore the environment.
+    • Speak to NPCs for dialogue and quests.
+    • Use the shop.
+    • Navigate menus and upgrade the fishing hook.
+    • Cast their fishing rod and enter the fishing mode.
 
-## **Walk around the environment** ##
-This control is purely to get around, accelerating and decelerating will be near instant.
+### POV
 
-WASD or left gamepad joystick to move omnidirectionally.
+The camera is in 3rd person and stays at a fixed overhead angle to the player character.
+Movement
+The player has basic lateral movement. The player may mount ledges.
 
-Hold shift or right face-button to run.
+### NPCs
 
-## First 5 minutes ##
-So, the players first 5 minutes should be spent ultimately exploring the fishing scenes and figuring out their best method of fishing. The player, after gathering their laurels, will find themselves exploring the town of jarrah key, after entering the world using the unambiguous menu. It’ll have straightforward buttons and be easy enough to navigate. Ideally the first few minutes the player will spend after navigating the menu, will be spent becoming familiar with the town of jarrah key. After going through the town of jarrah the player will find various “fishing spots” around the map. And learn the core fishing mechanics to the game. The basic idea for the game is tied into these aspects as the core experience of the game is to surprise and shock the player using diametrically opposed ideas: a calm and cute fishing experience, and a thrilling crime mystery sim where the player can’t really interfere but rather watch on in shock and horror as the town spirals to a place steven has trouble connecting to his memories.
+In the environment are several characters the player may interact with, they can have dialogue with the player, give the player quests, and give quest rewards.
 
-The menus will be ideally, succinct and aesthetic, setting the players expectations for a calm and casual game that will be easy and fun; only to pull the rug right out from under them immediately after the first 5 minutes. Bring in the previously mentioned shock factor the menus would seem really cosy and simple to trick the player into forming an initial idea of the game. Our team enjoyed the idea of steven, the main character stumbling through the story and unintentionally finding darker and darker secrets. The menus might be quite simple and cute, and the town will outwardly look super bright and fun however the story will drop like a bomb towards the end of the first 5 minutes and spiral further and further until the end of the mystery.
+### Quests
 
-Each fishing spot has a different environment, and a new and interesting set of fishes for the player to collect. Steven will record the different types of fish the player catches and document various relevant information as the player goes (i.e., where the fish is caught, its behaviour in its environment, the depth you’ll usually find it, etc...)The different fishing spots will be relevant to different parts of the story as the player towards the end of their first 5 minutes will find themselves unwittingly entering the mystery of jarrah key. The player will control steven as he stumbles around accidentally finding clues to deeper and darker mysteries as the game goes along.
+There will be main quests and side quests. Quests give rewards such as money, hook upgrade schematics, and non-gameplay items. Quests usually involve catching specific fish, sometimes to specific specifications.
 
-The story, the aesthetic and the fishing are the most central features of the game and we worked hard to make something that meshed the exact idea we had all formulated. The idea that the player can watch a game but not have it feel like a cutscene was a core concept we experimented with in the early stages too. Like, the player will solve the mysteries, but they won’t solve them. For instance, the player might find a bracelet in the lake and then because they don’t know who it is, they’ll hand it into the town hall or police station and then the police could arrest the players neighbour for murder, and it’ll be revealed that the bracelet was the evidence required to make the arrest.
+### Environment
 
--edited by Jasmine
+The environment consists of different levels of mostly flat ground, with props and enterable buildings. The different levels will usually have ramps that allow you access.
 
-## Interact with standard NPCs ##
-Upon walking up to NPCs with something to say, they will stop what they are doing and face the player character, a UI element will show above the NPC's head to indicate they can be interacted with. Interacting with NPCs pauses gameplay, brings up dialogue UI with character portraits and a text box. Dialogue is straightforward and returns to normal gameplay when exhausted. Interacting with an NPC may add an object to your inventory or add information to your journal.
+### Shop
 
-Space or down face-button to interact.
+The shop buys fish and sells depletable resources. The shop also allows you to buy hook upgrades once you have given them the required schematic.
 
-Space or down face-button to advance dialogue.
+### UI and Menus
 
-## Interact with vendor NPC ##
+There will be dialogue boxes for NPCs.
+* Tacklebox – Add and remove hook upgrades and bait.
+* Fishing Log – Look at the fish you’ve caught and their stats.
+* Inventory – Look at and organise things you have on you, such as fish you’ve caught and schematics.
+* Quest Log – Look at quests you have (active, inactive, and complete).
 
-To be filled out.
+## Fishing
 
-## Examine objects in the world ##
-Upon walking up to objects that can be interacted with a UI element will show above the object. Interacting with the object pauses gameplay, brings up a text box to describe what is observed. Interacting with an object may add an object to your inventory or add information to your journal.
+### Overview
 
-Space or down face-button to interact.
+During the fishing mode of gameplay, the goal is:
+* Move your fishing hook to navigate an underwater environment.
+* Seek out and observe fish to catch.
+* Use the hook’s tug input to catch fish.
+* Retrieving the fish from a complex environment.
+Once this is achieved you return to the overworld view, having caught a fish.
+The player can exit fishing mode, losing anything on their hook, with a held input that fills a gauge.
 
-## Access and manipulate menus ##
-At any time when not interacting in the overworld the player can open their menus.
+### POV
 
-These include:
+This mode is viewed from a 3rd person camera following the motion of the hook with a buffer/delay. The camera can be rotated around the hook with the mouse or right analog stick.
 
-* Journal
-* Inventory
-* Settings/exit
+### Movement
 
-I or up face-button to open the menu.
+* The hook is constantly moving down due to gravity.
+* The player can move the hook laterally with directional inputs.
+* The player tug the hook with an input. If this input is held after the tug is complete, the player can pull the hook up at a steady rate.
+* The player can hold an input to force the hook to sink quicker.
 
-I, Esc, up face-button, or right face-button to exit the menu.
+The movement of the hook can be influenced externally by:
+* Upgrades to the hook. This can change things like lateral movement speed, acceleration and deceleration, and tug strength.
+* Forces in the world. Such as water currents, magnets in the environment, and percussive blasts.
 
-WASD, left gamepad joystick, or gamepad directional buttons to navigate menus.
+### Snagging
 
-Space or down face-button to select menu items.
+Once the player has spotted a fish they want, they must snag it. To do this they must:
+* Enter the fish’s field of view and tug on the hook. This will draw the fish’s attention initially.
+* Stay within range of where they grabbed the fish’s attention, if they move too far away the fish will lose interest.
+* Tug the hook to increase the fish’s interest, doing so will bring the fish closer to the hook.
+* Do not go without tugging the hook for too long, or else the fish will lose interest.
+* Once the fish’s interest is full it will chase after the hook closely, tugging when it is close snags the fish.
+* The snagged fish will stick to your hook like a magnet.
+Once the player has snagged a fish, they may still move the hook, and potentially snag another fish, with the added difficulty of a bulky hook.
 
-## Go fishing ##
-At any time when not interacting in the overworld you can begin to cast your fishing line. This will stop your character from moving, instead you move a reticle on the horizontal plane within a radius of your character that denotes where you are going to cast your line. The reticle will be green when it is over a valid casting spot (ie. a body of water). When it is over an invalid casting spot it will be red, and you will be unable to cast. If you wish to cancel your cast you may move the reticle onto your character and press the cast button, or press the cancel button. If you cast in a valid casting spot your character will cast their hook into the water and the game will shift to the fishing gameplay scene.
+### Retrieving
 
+Once the player has snagged a fish, they may move as normal. To truly catch the fish they must bring it back to the surface. To do this they must:
+* Navigate the environment, using the raise command to bring the hook towards the surface.
+* Be sure not to bump the fish on any environmental objects, as this may knock it off.
+* Bring the snagged fish all the way to the surface.
 
-Q or left face-button to activate casting reticle.
+### Environment
 
-Q or left face-button to cast.
+Much of the difficulty and excitement of the fishing mode comes from a detailed and complex environment.
 
-Esc or right face-button to cancel casting mode.
+The environment will have various obstacles that the player must traverse in order to find specific fish.
 
-WASD or left gamepad joystick to move casting reticle.
+The initial space will be a shallow and broad space that has some easy to catch fish. This space will have various routes the player can take as they sink lower, that lead to unique fish.
 
-# Fishing #
-To be filled out.
+These routes will often be blocked off by certain environmental obstacles, such as strong currents, heat, or darkness.
+To traverse these obstacles the player will need to upgrade their hook in various ways, such as heavier hooks, heat resistant fishing line, and a torch.
+
+Things other than fish can be discovered in the environment, such as upgrade schematics and trinkets.
+
+### UI and Indication
+
+The screenspace UI includes a gauge displaying the depth of the hook. As well as icons that appear to show you dangerous environmental effects the hook is experiencing.
+There will also be text in the middle of the screen that says “Snagged!” when a fish is snagged.
+The world space UI is primarily concerned with fishing. 
+* The fish will flash an alert symbol when their attention is grabbed.
+* The fish will flash a frustration symbol when their attention is lost.
+* The fish will flash a sparkle each time the player tugs successfully in front of it.
+* The fish will flash a big sparkle when it is ready to be snagged.
+* The hook will flash a click spark when the fish or another object is snagged.
