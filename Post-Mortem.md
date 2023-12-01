@@ -1,18 +1,12 @@
-What went well:
+What went right:
+Early on we were able to provide a clear concept and art direction for Toy Tackle. We also managed to capture the childhood playroom wonder with the textures helping in bring it to life. Even though the not all goals were accomplished, the goals helped steer us into the direction to a functional product. We were able to have control over the structure of the game by implementing a new organisation system which lead to a playable game by the end.
 
-We developed and iterated upon a strong set of core mechanics for fishing that feel responsive and unique. Team members contributed ideas well to improve the fishing mechanics.
-All members of the team worked well to create separate assets and systems for the underwater environments to desired specifications, which were brought together without much difficulty.
-Despite the hectic environment our in-class testing was very fruitful. We had formulated a questionnaire that allowed testers to get to the core of the issues in the game. And those managing the playtests also received practicable information from testers.
-We were able to develop and art style with contrubutions from multiple team members that stayed cohesiveand came together well.
-
-What went poorly:
-
-Much of our issues came from having an unclear vision of the game we wanted to achieve by the end of semester. The idea of what we were making and at what pace was often not shared by all members of the team.
-We had something of a delayed start to our work at the onset of the semester, with several weeks spent on concepting and brainstorming.
-Often communication of each member's status was minimal or sporadic. It was sometimes difficult to determine what stage different members were at and whether tasks were being worked on or not.
+what went wrong:
+Time did pose as a challenge, it affected our progress, preventing the game from reaching an optimal level.
+Setting orders of operation, particularly in the asset planning resulted in setbacks and change 
+in the created assets and assets that were needed. Personal and external factors also lead to stacking of incomplete tasks which resulted in added stress. Effectively balancing work load could have eased
+the issue of excessive or insufficient tasks.
 
 What could be done differently:
-
-An extended pitch could be established early on to clearly define what mechanics and art need implementing and an estimate of the work required for each.
-Make sure that each member knows what amount of work is expected of them at the beginning of each sprint.
-Communication channels for more detailed and specific status updates could be established. Such as individual channels for each team member, and a regularly updated public checklist for each member.
+Dedicating a brainstorming session to specify all essential components at each stage of development
+and organising task to ensures equal distribution of work among the team. Improving the planning process by setting realistic timelines and goals while considering unpredictable factors that could affect tasks, and to strictly adhering to weekly targets.
